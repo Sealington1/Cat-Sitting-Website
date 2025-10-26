@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login / Sign Up - Purrfect Cat Sitting</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <h1 class="logo">Purrfect Cat Sitting</h1>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="aboutpage.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html" class="login-btn">Login</a>
+      </nav>
+    </div>
+  </header>
+  </header>
+
+  <div class="auth-container">
+    <div class="tabs">
+      <button id="loginTab" class="active" onclick="showForm('login')">Login</button>
+      <button id="signupTab" onclick="showForm('signup')">Create Account</button>
+    </div>
+
+    <!-- Login Form -->
+    <form action="/login" method="POST" class="auth-form active" id="loginForm">
+      <label for="login-username">Username</label>
+      <input type="text" id="login-username" name="username" required>
+
+      <label for="login-password">Password</label>
+      <input type="password" id="login-password" name="password" required>
+
+      <button type="submit">Login</button>
+    </form>
+
+    <!-- Sign Up Form -->
+    <form action="/signup" method="POST" class="auth-form" id="signupForm">
+      <label for="signup-username">Username</label>
+      <input type="text" id="signup-username" name="username" required>
+
+      <label for="signup-password">Password</label>
+      <input type="password" id="signup-password" name="password" required>
+
+      <button type="submit">Create Account</button>
+    </form>
+  </div>
+
+  <script>
+    function showForm(form) {
+      // Toggle active tab button
+      document.getElementById('loginTab').classList.toggle('active', form === 'login');
+      document.getElementById('signupTab').classList.toggle('active', form === 'signup');
+
+      // Toggle forms
+      document.getElementById('loginForm').classList.toggle('active', form === 'login');
+      document.getElementById('signupForm').classList.toggle('active', form === 'signup');
+    }
+  </script>
+</body>
+</html>

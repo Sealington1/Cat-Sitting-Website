@@ -1,0 +1,106 @@
+/* General page styling */
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #fff8f0;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+/* Header styling */
+header {
+  background-color: #ffb347;
+  color: #fff;
+  padding: 20px 0;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2em;
+}
+
+nav {
+  margin-top: 10px;
+}
+
+/* Buttons in the header */
+nav .btn {
+  display: inline-block;
+  padding: 8px 16px;
+  margin: 0 5px;
+  background-color: #fff;
+  color: #ff6600;
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+nav .btn:hover {
+  background-color: #ffe0cc;
+}
+
+/* Logout button styling */
+nav .logout {
+  background-color: #ff4d4d;
+  color: #fff;
+}
+
+nav .logout:hover {
+  background-color: #ff9999;
+}
+
+/* Main content */
+main {
+  padding: 20px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* Appointments section */
+.appointments h2 {
+  color: #ff6600;
+  margin-bottom: 15px;
+}
+
+.appointments ul {
+  list-style: none;
+  padding: 0;
+}
+
+.appointments li {
+  background-color: #fff3e6;
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  box-shadow: 1px 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Cancel button */
+.cancel-btn {
+  margin-left: 15px;
+  padding: 5px 10px;
+  background-color: #ff4d4d;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.cancel-btn:hover {
+  background-color: #ff9999;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+  nav .btn {
+    display: block;
+    margin: 5px 0;
+  }
+
+  main {
+    padding: 15px;
+  }
+}

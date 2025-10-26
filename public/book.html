@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book an Appointment - Purrfect Cat Sitting</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <h1 class="logo">Purrfect Cat Sitting</h1>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="aboutpage.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html" class="login-btn">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Booking Section -->
+  <section class="booking">
+    <h2>Book a Cat Sitting Appointment</h2>
+    <p>Please fill in the details below to schedule your cat’s visit.</p>
+
+    <!-- 
+      If using Node.js back end from earlier, set action="/book" method="POST".
+      If not yet built, leave as "#" for now.
+    -->
+    <form action="/book" method="POST" class="booking-form">
+      <label for="name">Your Name:</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="catName">Cat’s Name:</label>
+      <input type="text" id="catName" name="catName" required>
+      
+      <label for="date">Date:</label>
+      <input type="date" id="date" name="date" required>
+       
+  
+
+      <label for="time">Time:</label>
+      <input type="time" id="time" name="time" required>
+
+      <label for="notes">Special Instructions (optional):</label>
+      <textarea id="notes" name="notes" rows="4" placeholder="E.g. feeding schedule, medications..."></textarea>
+
+      <button type="submit">Book Appointment</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Purrfect Cat Sitting. All rights reserved.</p>
+  </footer>
+</body>
+</html>
